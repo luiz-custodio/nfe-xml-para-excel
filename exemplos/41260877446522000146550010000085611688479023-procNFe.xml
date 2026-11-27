@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nfeProc versao="4.00" xmlns="http://www.portalfiscal.inf.br/nfe">
+  <NFe xmlns="http://www.portalfiscal.inf.br/nfe">
+    <infNFe Id="NFe41260877446522000146550010000085611688479023" versao="4.00">
+      <ide><cUF>41</cUF><cNF>68847902</cNF><natOp>Venda de mercadoria</natOp><mod>55</mod><serie>1</serie><nNF>8561</nNF><dhEmi>2026-08-29T13:29:00-03:00</dhEmi><tpNF>1</tpNF><tpAmb>2</tpAmb></ide>
+      <emit><CNPJ>77446522000146</CNPJ><xNome>Papelaria Horizonte Distribuidora Ltda</xNome><enderEmit><xMun>Curitiba</xMun><UF>PR</UF></enderEmit></emit>
+      <dest><CNPJ>23775684000107</CNPJ><xNome>Oficina Modelo Comércio de Peças Ltda</xNome></dest>
+      <det nItem="1">
+        <prod><cProd>P008</cProd><cEAN>SEM GTIN</cEAN><xProd>Etiqueta adesiva 100x50, rolo</xProd><NCM>48211000</NCM><CFOP>5102</CFOP><uCom>RL</uCom><qCom>54.0000</qCom><vUnCom>13.1000</vUnCom><vProd>707.40</vProd></prod>
+      </det>
+      <det nItem="2">
+        <prod><cProd>P003</cProd><cEAN>SEM GTIN</cEAN><xProd>Fita adesiva transparente 45mm x 100m</xProd><NCM>39191010</NCM><CFOP>5102</CFOP><uCom>RL</uCom><qCom>47.0000</qCom><vUnCom>5.8000</vUnCom><vProd>272.60</vProd></prod>
+      </det>
+      <det nItem="3">
+        <prod><cProd>P007</cProd><cEAN>SEM GTIN</cEAN><xProd>Luva nitrílica, caixa com 100</xProd><NCM>40151900</NCM><CFOP>5102</CFOP><uCom>CX</uCom><qCom>31.0000</qCom><vUnCom>42.7000</vUnCom><vProd>1323.70</vProd></prod>
+      </det>
+      <total><ICMSTot><vBC>2303.70</vBC><vICMS>276.44</vICMS><vProd>2303.70</vProd><vFrete>0.00</vFrete><vDesc>0.00</vDesc><vNF>2303.70</vNF></ICMSTot></total>
+    </infNFe>
+  </NFe>
+  <protNFe versao="4.00"><infProt><tpAmb>2</tpAmb><chNFe>41260877446522000146550010000085611688479023</chNFe><dhRecbto>2026-08-29T13:31:00-03:00</dhRecbto><nProt>410000068847902</nProt><cStat>100</cStat><xMotivo>Autorizado o uso da NF-e</xMotivo></infProt></protNFe>
+</nfeProc>

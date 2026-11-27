@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nfeProc versao="4.00" xmlns="http://www.portalfiscal.inf.br/nfe">
+  <NFe xmlns="http://www.portalfiscal.inf.br/nfe">
+    <infNFe Id="NFe41261077446522000146550010000086131130840150" versao="4.00">
+      <ide><cUF>41</cUF><cNF>13084015</cNF><natOp>Venda de mercadoria</natOp><mod>55</mod><serie>1</serie><nNF>8613</nNF><dhEmi>2026-10-08T08:03:00-03:00</dhEmi><tpNF>1</tpNF><tpAmb>2</tpAmb></ide>
+      <emit><CNPJ>77446522000146</CNPJ><xNome>Papelaria Horizonte Distribuidora Ltda</xNome><enderEmit><xMun>Curitiba</xMun><UF>PR</UF></enderEmit></emit>
+      <dest><CNPJ>23775684000107</CNPJ><xNome>Oficina Modelo Comércio de Peças Ltda</xNome></dest>
+      <det nItem="1">
+        <prod><cProd>P002</cProd><cEAN>SEM GTIN</cEAN><xProd>Caixa de papelão 40x30x30</xProd><NCM>48191000</NCM><CFOP>5102</CFOP><uCom>UN</uCom><qCom>21.0000</qCom><vUnCom>6.3500</vUnCom><vProd>133.35</vProd></prod>
+      </det>
+      <det nItem="2">
+        <prod><cProd>P010</cProd><cEAN>SEM GTIN</cEAN><xProd>Pano multiuso, pacote com 5</xProd><NCM>63071000</NCM><CFOP>5102</CFOP><uCom>PC</uCom><qCom>50.0000</qCom><vUnCom>9.6000</vUnCom><vProd>480.00</vProd></prod>
+      </det>
+      <det nItem="3">
+        <prod><cProd>P006</cProd><cEAN>SEM GTIN</cEAN><xProd>Detergente neutro 5 litros</xProd><NCM>34022000</NCM><CFOP>5102</CFOP><uCom>GL</uCom><qCom>30.0000</qCom><vUnCom>17.2500</vUnCom><vProd>517.50</vProd></prod>
+      </det>
+      <total><ICMSTot><vBC>1118.85</vBC><vICMS>134.26</vICMS><vProd>1130.85</vProd><vFrete>0.00</vFrete><vDesc>12.00</vDesc><vNF>1118.85</vNF></ICMSTot></total>
+    </infNFe>
+  </NFe>
+  <protNFe versao="4.00"><infProt><tpAmb>2</tpAmb><chNFe>41261077446522000146550010000086131130840150</chNFe><dhRecbto>2026-10-08T08:05:00-03:00</dhRecbto><nProt>410000013084015</nProt><cStat>100</cStat><xMotivo>Autorizado o uso da NF-e</xMotivo></infProt></protNFe>
+</nfeProc>

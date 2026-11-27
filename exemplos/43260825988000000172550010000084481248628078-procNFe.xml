@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nfeProc versao="4.00" xmlns="http://www.portalfiscal.inf.br/nfe">
+  <NFe xmlns="http://www.portalfiscal.inf.br/nfe">
+    <infNFe Id="NFe43260825988000000172550010000084481248628078" versao="4.00">
+      <ide><cUF>43</cUF><cNF>24862807</cNF><natOp>Venda de mercadoria</natOp><mod>55</mod><serie>1</serie><nNF>8448</nNF><dhEmi>2026-08-11T15:15:00-03:00</dhEmi><tpNF>1</tpNF><tpAmb>2</tpAmb></ide>
+      <emit><CNPJ>25988000000172</CNPJ><xNome>Aurora Materiais de Escritório Ltda</xNome><enderEmit><xMun>Porto Alegre</xMun><UF>RS</UF></enderEmit></emit>
+      <dest><CNPJ>23775684000107</CNPJ><xNome>Oficina Modelo Comércio de Peças Ltda</xNome></dest>
+      <det nItem="1">
+        <prod><cProd>P002</cProd><cEAN>SEM GTIN</cEAN><xProd>Caixa de papelão 40x30x30</xProd><NCM>48191000</NCM><CFOP>5102</CFOP><uCom>UN</uCom><qCom>53.0000</qCom><vUnCom>6.3500</vUnCom><vProd>336.55</vProd></prod>
+      </det>
+      <det nItem="2">
+        <prod><cProd>P008</cProd><cEAN>SEM GTIN</cEAN><xProd>Etiqueta adesiva 100x50, rolo</xProd><NCM>48211000</NCM><CFOP>5102</CFOP><uCom>RL</uCom><qCom>58.0000</qCom><vUnCom>13.1000</vUnCom><vProd>759.80</vProd></prod>
+      </det>
+      <det nItem="3">
+        <prod><cProd>P001</cProd><cEAN>SEM GTIN</cEAN><xProd>Papel sulfite A4 75g, resma 500 folhas</xProd><NCM>48025610</NCM><CFOP>5102</CFOP><uCom>RS</uCom><qCom>44.0000</qCom><vUnCom>24.9000</vUnCom><vProd>1095.60</vProd></prod>
+      </det>
+      <total><ICMSTot><vBC>2191.95</vBC><vICMS>263.03</vICMS><vProd>2191.95</vProd><vFrete>58.50</vFrete><vDesc>0.00</vDesc><vNF>2250.45</vNF></ICMSTot></total>
+    </infNFe>
+  </NFe>
+  <protNFe versao="4.00"><infProt><tpAmb>2</tpAmb><chNFe>43260825988000000172550010000084481248628078</chNFe><dhRecbto>2026-08-11T15:17:00-03:00</dhRecbto><nProt>430000024862807</nProt><cStat>100</cStat><xMotivo>Autorizado o uso da NF-e</xMotivo></infProt></protNFe>
+</nfeProc>

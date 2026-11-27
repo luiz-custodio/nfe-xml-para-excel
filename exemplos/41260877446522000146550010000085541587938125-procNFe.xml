@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nfeProc versao="4.00" xmlns="http://www.portalfiscal.inf.br/nfe">
+  <NFe xmlns="http://www.portalfiscal.inf.br/nfe">
+    <infNFe Id="NFe41260877446522000146550010000085541587938125" versao="4.00">
+      <ide><cUF>41</cUF><cNF>58793812</cNF><natOp>Venda de mercadoria</natOp><mod>55</mod><serie>1</serie><nNF>8554</nNF><dhEmi>2026-08-12T12:01:00-03:00</dhEmi><tpNF>1</tpNF><tpAmb>2</tpAmb></ide>
+      <emit><CNPJ>77446522000146</CNPJ><xNome>Papelaria Horizonte Distribuidora Ltda</xNome><enderEmit><xMun>Curitiba</xMun><UF>PR</UF></enderEmit></emit>
+      <dest><CNPJ>23775684000107</CNPJ><xNome>Oficina Modelo Comércio de Peças Ltda</xNome></dest>
+      <det nItem="1">
+        <prod><cProd>P007</cProd><cEAN>SEM GTIN</cEAN><xProd>Luva nitrílica, caixa com 100</xProd><NCM>40151900</NCM><CFOP>5102</CFOP><uCom>CX</uCom><qCom>36.0000</qCom><vUnCom>42.7000</vUnCom><vProd>1537.20</vProd></prod>
+      </det>
+      <det nItem="2">
+        <prod><cProd>P002</cProd><cEAN>SEM GTIN</cEAN><xProd>Caixa de papelão 40x30x30</xProd><NCM>48191000</NCM><CFOP>5102</CFOP><uCom>UN</uCom><qCom>32.0000</qCom><vUnCom>6.3500</vUnCom><vProd>203.20</vProd></prod>
+      </det>
+      <det nItem="3">
+        <prod><cProd>P010</cProd><cEAN>SEM GTIN</cEAN><xProd>Pano multiuso, pacote com 5</xProd><NCM>63071000</NCM><CFOP>5102</CFOP><uCom>PC</uCom><qCom>56.0000</qCom><vUnCom>9.6000</vUnCom><vProd>537.60</vProd></prod>
+      </det>
+      <det nItem="4">
+        <prod><cProd>P005</cProd><cEAN>SEM GTIN</cEAN><xProd>Parafuso sextavado 1/4 x 2, cento</xProd><NCM>73181500</NCM><CFOP>5102</CFOP><uCom>CT</uCom><qCom>8.0000</qCom><vUnCom>21.4000</vUnCom><vProd>171.20</vProd></prod>
+      </det>
+      <total><ICMSTot><vBC>2437.20</vBC><vICMS>292.46</vICMS><vProd>2449.20</vProd><vFrete>58.50</vFrete><vDesc>12.00</vDesc><vNF>2495.70</vNF></ICMSTot></total>
+    </infNFe>
+  </NFe>
+  <protNFe versao="4.00"><infProt><tpAmb>2</tpAmb><chNFe>41260877446522000146550010000085541587938125</chNFe><dhRecbto>2026-08-12T12:03:00-03:00</dhRecbto><nProt>410000058793812</nProt><cStat>100</cStat><xMotivo>Autorizado o uso da NF-e</xMotivo></infProt></protNFe>
+</nfeProc>

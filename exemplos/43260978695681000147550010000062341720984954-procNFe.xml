@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nfeProc versao="4.00" xmlns="http://www.portalfiscal.inf.br/nfe">
+  <NFe xmlns="http://www.portalfiscal.inf.br/nfe">
+    <infNFe Id="NFe43260978695681000147550010000062341720984954" versao="4.00">
+      <ide><cUF>43</cUF><cNF>72098495</cNF><natOp>Venda de mercadoria</natOp><mod>55</mod><serie>1</serie><nNF>6234</nNF><dhEmi>2026-09-28T13:38:00-03:00</dhEmi><tpNF>1</tpNF><tpAmb>2</tpAmb></ide>
+      <emit><CNPJ>78695681000147</CNPJ><xNome>Ferragens Monte Claro Ltda</xNome><enderEmit><xMun>Caxias do Sul</xMun><UF>RS</UF></enderEmit></emit>
+      <dest><CNPJ>23775684000107</CNPJ><xNome>Oficina Modelo Comércio de Peças Ltda</xNome></dest>
+      <det nItem="1">
+        <prod><cProd>P002</cProd><cEAN>SEM GTIN</cEAN><xProd>Caixa de papelão 40x30x30</xProd><NCM>48191000</NCM><CFOP>5102</CFOP><uCom>UN</uCom><qCom>19.0000</qCom><vUnCom>6.3500</vUnCom><vProd>120.65</vProd></prod>
+      </det>
+      <det nItem="2">
+        <prod><cProd>P006</cProd><cEAN>SEM GTIN</cEAN><xProd>Detergente neutro 5 litros</xProd><NCM>34022000</NCM><CFOP>5102</CFOP><uCom>GL</uCom><qCom>53.0000</qCom><vUnCom>17.2500</vUnCom><vProd>914.25</vProd></prod>
+      </det>
+      <det nItem="3">
+        <prod><cProd>P005</cProd><cEAN>SEM GTIN</cEAN><xProd>Parafuso sextavado 1/4 x 2, cento</xProd><NCM>73181500</NCM><CFOP>5102</CFOP><uCom>CT</uCom><qCom>23.0000</qCom><vUnCom>21.4000</vUnCom><vProd>492.20</vProd></prod>
+      </det>
+      <det nItem="4">
+        <prod><cProd>P004</cProd><cEAN>SEM GTIN</cEAN><xProd>Caneta esferográfica azul, caixa com 50</xProd><NCM>96081000</NCM><CFOP>5102</CFOP><uCom>CX</uCom><qCom>4.0000</qCom><vUnCom>38.0000</vUnCom><vProd>152.00</vProd></prod>
+      </det>
+      <total><ICMSTot><vBC>1679.10</vBC><vICMS>201.49</vICMS><vProd>1679.10</vProd><vFrete>58.50</vFrete><vDesc>0.00</vDesc><vNF>1737.60</vNF></ICMSTot></total>
+    </infNFe>
+  </NFe>
+  <protNFe versao="4.00"><infProt><tpAmb>2</tpAmb><chNFe>43260978695681000147550010000062341720984954</chNFe><dhRecbto>2026-09-28T13:40:00-03:00</dhRecbto><nProt>430000072098495</nProt><cStat>100</cStat><xMotivo>Autorizado o uso da NF-e</xMotivo></infProt></protNFe>
+</nfeProc>

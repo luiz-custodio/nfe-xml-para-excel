@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nfeProc versao="4.00" xmlns="http://www.portalfiscal.inf.br/nfe">
+  <NFe xmlns="http://www.portalfiscal.inf.br/nfe">
+    <infNFe Id="NFe42260852880483000160550010000030761368217446" versao="4.00">
+      <ide><cUF>42</cUF><cNF>36821744</cNF><natOp>Venda de mercadoria</natOp><mod>55</mod><serie>1</serie><nNF>3076</nNF><dhEmi>2026-08-19T16:59:00-03:00</dhEmi><tpNF>1</tpNF><tpAmb>2</tpAmb></ide>
+      <emit><CNPJ>52880483000160</CNPJ><xNome>Cedro Embalagens Indústria e Comércio S.A.</xNome><enderEmit><xMun>Joinville</xMun><UF>SC</UF></enderEmit></emit>
+      <dest><CNPJ>23775684000107</CNPJ><xNome>Oficina Modelo Comércio de Peças Ltda</xNome></dest>
+      <det nItem="1">
+        <prod><cProd>P008</cProd><cEAN>SEM GTIN</cEAN><xProd>Etiqueta adesiva 100x50, rolo</xProd><NCM>48211000</NCM><CFOP>5102</CFOP><uCom>RL</uCom><qCom>52.0000</qCom><vUnCom>13.1000</vUnCom><vProd>681.20</vProd></prod>
+      </det>
+      <det nItem="2">
+        <prod><cProd>P010</cProd><cEAN>SEM GTIN</cEAN><xProd>Pano multiuso, pacote com 5</xProd><NCM>63071000</NCM><CFOP>5102</CFOP><uCom>PC</uCom><qCom>28.0000</qCom><vUnCom>9.6000</vUnCom><vProd>268.80</vProd></prod>
+      </det>
+      <det nItem="3">
+        <prod><cProd>P009</cProd><cEAN>SEM GTIN</cEAN><xProd>Toner compatível preto</xProd><NCM>84439933</NCM><CFOP>5102</CFOP><uCom>UN</uCom><qCom>36.0000</qCom><vUnCom>89.9000</vUnCom><vProd>3236.40</vProd></prod>
+      </det>
+      <total><ICMSTot><vBC>4186.40</vBC><vICMS>502.37</vICMS><vProd>4186.40</vProd><vFrete>0.00</vFrete><vDesc>0.00</vDesc><vNF>4186.40</vNF></ICMSTot></total>
+    </infNFe>
+  </NFe>
+  <protNFe versao="4.00"><infProt><tpAmb>2</tpAmb><chNFe>42260852880483000160550010000030761368217446</chNFe><dhRecbto>2026-08-19T17:01:00-03:00</dhRecbto><nProt>420000036821744</nProt><cStat>100</cStat><xMotivo>Autorizado o uso da NF-e</xMotivo></infProt></protNFe>
+</nfeProc>

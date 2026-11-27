@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<NFe xmlns="http://www.portalfiscal.inf.br/nfe">
+    <infNFe Id="NFe43261078695681000147550010000062571657403672" versao="4.00">
+      <ide><cUF>43</cUF><cNF>65740367</cNF><natOp>Venda de mercadoria</natOp><mod>55</mod><serie>1</serie><nNF>6257</nNF><dhEmi>2026-10-07T14:37:00-03:00</dhEmi><tpNF>1</tpNF><tpAmb>2</tpAmb></ide>
+      <emit><CNPJ>78695681000147</CNPJ><xNome>Ferragens Monte Claro Ltda</xNome><enderEmit><xMun>Caxias do Sul</xMun><UF>RS</UF></enderEmit></emit>
+      <dest><CNPJ>23775684000107</CNPJ><xNome>Oficina Modelo Comércio de Peças Ltda</xNome></dest>
+      <det nItem="1">
+        <prod><cProd>P007</cProd><cEAN>SEM GTIN</cEAN><xProd>Luva nitrílica, caixa com 100</xProd><NCM>40151900</NCM><CFOP>5102</CFOP><uCom>CX</uCom><qCom>15.0000</qCom><vUnCom>42.7000</vUnCom><vProd>640.50</vProd></prod>
+      </det>
+      <det nItem="2">
+        <prod><cProd>P004</cProd><cEAN>SEM GTIN</cEAN><xProd>Caneta esferográfica azul, caixa com 50</xProd><NCM>96081000</NCM><CFOP>5102</CFOP><uCom>CX</uCom><qCom>50.0000</qCom><vUnCom>38.0000</vUnCom><vProd>1900.00</vProd></prod>
+      </det>
+      <det nItem="3">
+        <prod><cProd>P010</cProd><cEAN>SEM GTIN</cEAN><xProd>Pano multiuso, pacote com 5</xProd><NCM>63071000</NCM><CFOP>5102</CFOP><uCom>PC</uCom><qCom>9.0000</qCom><vUnCom>9.6000</vUnCom><vProd>86.40</vProd></prod>
+      </det>
+      <det nItem="4">
+        <prod><cProd>P006</cProd><cEAN>SEM GTIN</cEAN><xProd>Detergente neutro 5 litros</xProd><NCM>34022000</NCM><CFOP>5102</CFOP><uCom>GL</uCom><qCom>12.0000</qCom><vUnCom>17.2500</vUnCom><vProd>207.00</vProd></prod>
+      </det>
+      <total><ICMSTot><vBC>2821.90</vBC><vICMS>338.63</vICMS><vProd>2833.90</vProd><vFrete>0.00</vFrete><vDesc>12.00</vDesc><vNF>2821.90</vNF></ICMSTot></total>
+    </infNFe>
+  </NFe>

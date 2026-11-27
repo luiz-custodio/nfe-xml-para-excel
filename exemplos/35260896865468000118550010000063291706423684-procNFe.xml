@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nfeProc versao="4.00" xmlns="http://www.portalfiscal.inf.br/nfe">
+  <NFe xmlns="http://www.portalfiscal.inf.br/nfe">
+    <infNFe Id="NFe35260896865468000118550010000063291706423684" versao="4.00">
+      <ide><cUF>35</cUF><cNF>70642368</cNF><natOp>Venda de mercadoria</natOp><mod>55</mod><serie>1</serie><nNF>6329</nNF><dhEmi>2026-08-25T08:41:00-03:00</dhEmi><tpNF>1</tpNF><tpAmb>2</tpAmb></ide>
+      <emit><CNPJ>96865468000118</CNPJ><xNome>Límpido Produtos de Limpeza Ltda</xNome><enderEmit><xMun>Campinas</xMun><UF>SP</UF></enderEmit></emit>
+      <dest><CNPJ>23775684000107</CNPJ><xNome>Oficina Modelo Comércio de Peças Ltda</xNome></dest>
+      <det nItem="1">
+        <prod><cProd>P008</cProd><cEAN>SEM GTIN</cEAN><xProd>Etiqueta adesiva 100x50, rolo</xProd><NCM>48211000</NCM><CFOP>5102</CFOP><uCom>RL</uCom><qCom>9.0000</qCom><vUnCom>13.1000</vUnCom><vProd>117.90</vProd></prod>
+      </det>
+      <det nItem="2">
+        <prod><cProd>P001</cProd><cEAN>SEM GTIN</cEAN><xProd>Papel sulfite A4 75g, resma 500 folhas</xProd><NCM>48025610</NCM><CFOP>5102</CFOP><uCom>RS</uCom><qCom>42.0000</qCom><vUnCom>24.9000</vUnCom><vProd>1045.80</vProd></prod>
+      </det>
+      <total><ICMSTot><vBC>1163.70</vBC><vICMS>139.64</vICMS><vProd>1163.70</vProd><vFrete>0.00</vFrete><vDesc>0.00</vDesc><vNF>1163.70</vNF></ICMSTot></total>
+    </infNFe>
+  </NFe>
+  <protNFe versao="4.00"><infProt><tpAmb>2</tpAmb><chNFe>35260896865468000118550010000063291706423684</chNFe><dhRecbto>2026-08-25T08:43:00-03:00</dhRecbto><nProt>350000070642368</nProt><cStat>100</cStat><xMotivo>Autorizado o uso da NF-e</xMotivo></infProt></protNFe>
+</nfeProc>

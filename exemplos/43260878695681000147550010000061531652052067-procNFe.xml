@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nfeProc versao="4.00" xmlns="http://www.portalfiscal.inf.br/nfe">
+  <NFe xmlns="http://www.portalfiscal.inf.br/nfe">
+    <infNFe Id="NFe43260878695681000147550010000061531652052067" versao="4.00">
+      <ide><cUF>43</cUF><cNF>65205206</cNF><natOp>Venda de mercadoria</natOp><mod>55</mod><serie>1</serie><nNF>6153</nNF><dhEmi>2026-08-25T15:23:00-03:00</dhEmi><tpNF>1</tpNF><tpAmb>2</tpAmb></ide>
+      <emit><CNPJ>78695681000147</CNPJ><xNome>Ferragens Monte Claro Ltda</xNome><enderEmit><xMun>Caxias do Sul</xMun><UF>RS</UF></enderEmit></emit>
+      <dest><CNPJ>23775684000107</CNPJ><xNome>Oficina Modelo Comércio de Peças Ltda</xNome></dest>
+      <det nItem="1">
+        <prod><cProd>P008</cProd><cEAN>SEM GTIN</cEAN><xProd>Etiqueta adesiva 100x50, rolo</xProd><NCM>48211000</NCM><CFOP>5102</CFOP><uCom>RL</uCom><qCom>6.0000</qCom><vUnCom>13.1000</vUnCom><vProd>78.60</vProd></prod>
+      </det>
+      <det nItem="2">
+        <prod><cProd>P001</cProd><cEAN>SEM GTIN</cEAN><xProd>Papel sulfite A4 75g, resma 500 folhas</xProd><NCM>48025610</NCM><CFOP>5102</CFOP><uCom>RS</uCom><qCom>1.0000</qCom><vUnCom>24.9000</vUnCom><vProd>24.90</vProd></prod>
+      </det>
+      <total><ICMSTot><vBC>103.50</vBC><vICMS>12.42</vICMS><vProd>103.50</vProd><vFrete>58.50</vFrete><vDesc>0.00</vDesc><vNF>162.00</vNF></ICMSTot></total>
+    </infNFe>
+  </NFe>
+  <protNFe versao="4.00"><infProt><tpAmb>2</tpAmb><chNFe>43260878695681000147550010000061531652052067</chNFe><dhRecbto>2026-08-25T15:25:00-03:00</dhRecbto><nProt>430000065205206</nProt><cStat>100</cStat><xMotivo>Autorizado o uso da NF-e</xMotivo></infProt></protNFe>
+</nfeProc>

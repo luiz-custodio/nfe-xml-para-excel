@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nfeProc versao="4.00" xmlns="http://www.portalfiscal.inf.br/nfe">
+  <NFe xmlns="http://www.portalfiscal.inf.br/nfe">
+    <infNFe Id="NFe35260996865468000118550010000063801131355943" versao="4.00">
+      <ide><cUF>35</cUF><cNF>13135594</cNF><natOp>Venda de mercadoria</natOp><mod>55</mod><serie>1</serie><nNF>6380</nNF><dhEmi>2026-09-18T12:50:00-03:00</dhEmi><tpNF>1</tpNF><tpAmb>2</tpAmb></ide>
+      <emit><CNPJ>96865468000118</CNPJ><xNome>Límpido Produtos de Limpeza Ltda</xNome><enderEmit><xMun>Campinas</xMun><UF>SP</UF></enderEmit></emit>
+      <dest><CNPJ>23775684000107</CNPJ><xNome>Oficina Modelo Comércio de Peças Ltda</xNome></dest>
+      <det nItem="
